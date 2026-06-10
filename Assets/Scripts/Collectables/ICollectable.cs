@@ -1,4 +1,4 @@
-public interface ICollectable : IInteractable
+public interface ICollectable
 {
     void OnPickUp(IInteractor whoPickedUp);
     void OnDropOut(IInteractor whoDroppedOut);
