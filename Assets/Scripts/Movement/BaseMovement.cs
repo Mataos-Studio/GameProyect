@@ -76,4 +76,6 @@ public abstract class BaseMovement : MonoBehaviour, IMovement
     {
         Speed += addValue;
     }
+
+    public Vector3 GetCurrentPosition() => transform.position;
 }

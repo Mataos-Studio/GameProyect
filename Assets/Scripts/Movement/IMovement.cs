@@ -6,4 +6,5 @@ public interface IMovement
     void ChangeSpeed(float newValue);
     void AddSpeed(float addValue);
     void ChangeDirection(Vector3 newDirection);
+    public Vector3 GetCurrentPosition();
 }

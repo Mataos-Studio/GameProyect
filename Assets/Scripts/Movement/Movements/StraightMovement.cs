@@ -1,12 +1,10 @@
-using System.Numerics;
+
+using UnityEngine;
 
 public class StraightMovement : BaseMovement
 {
-    public Vector3 Direction
+    public StraightMovement()
     {
-        get => direction;
-        set {
-            ChangeDirection(direction);
-        }
+        Direction = new Vector3(1, 0);
     }
 }

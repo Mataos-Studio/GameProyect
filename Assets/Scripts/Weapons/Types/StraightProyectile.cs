@@ -1,12 +1,14 @@
 using UnityEngine;
 
-public class StraightProyectile : MonoBehaviour, IType
+public class StraightProyectile : IType
 {
     public GameObject InstantiateProyectile(GameObject prefab)
     {
-        var instance = Instantiate(prefab);
+        var instance = Object.Instantiate(prefab);
 
         //TODO: Add Straight Movement class when implemented. Use AddComponent
+
+        instance.AddComponent<StraightMovement>();
 
         return instance;
     }
