@@ -398,6 +398,7 @@ GameObject:
   - component: {fileID: 506989698}
   - component: {fileID: 506989697}
   - component: {fileID: 506989696}
+  - component: {fileID: 506989703}
   m_Layer: 0
   m_Name: Player
   m_TagString: Untagged
@@ -459,7 +460,19 @@ MonoBehaviour:
     m_ActionId: 9dce2afa-2a46-4875-bf69-1900b1959255
     m_ActionName: 'StandardActions/Move[/Keyboard/w,/Keyboard/s,/Keyboard/a,/Keyboard/d]'
   - m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 506989703}
+        m_TargetAssemblyTypeName: InventoryWithWeapon, Assembly-CSharp
+        m_MethodName: TriggerWeaponAttack
+        m_Mode: 0
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
     m_ActionId: 3641ce81-f349-46ba-bc59-1418399f052a
     m_ActionName: 'StandardActions/Shoot1[/Mouse/leftButton]'
   - m_PersistentCalls:
@@ -593,6 +606,19 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &506989703
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 506989695}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0b303b98b173a9842a267982e6f12a7e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InventoryWithWeapon
+  a: 1
 --- !u!1 &832575517
 GameObject:
   m_ObjectHideFlags: 0
