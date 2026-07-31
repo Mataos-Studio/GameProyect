@@ -5,9 +5,10 @@ using Unity.VisualScripting;
 public class RoomData
 {
     private List<Door> doors = new();
+    private List<Vector2Int> PosAvailables = new();
     private Vector2Int origin = new();
     private int id;
-    private Vector2Int size = new();
+    private Vector2Int size;
     private GameObject roomObj;
     
     public RoomData(GameObject room, int id, Vector2Int size)
@@ -58,5 +59,25 @@ public class RoomData
         {
             Debug.Log("Posición nula");
         }
+    }
+
+    private void SetPossibleDoors()
+    {
+        for(int i = 0; i < size.x; i++)
+        {
+            for(int j = 0; j < size.y; j++)
+            {
+                if((i == 0 || i == size.x - 1) ^ (j == 0 || j == size.y - 1)) //Solo las posiciones de borde sin esquinas
+                {
+                    PosAvailables.Add(new Vector2Int(i,j));
+                }
+            }
+        }
+    }
+
+    public List<Vector2Int> GetPossibleDoors()
+    {
+        SetPossibleDoors(); //Temporal
+        return PosAvailables;
     }
 }

@@ -275,7 +275,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1485d51464848bc4abe0c00afe94cc5b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RoomCreator
-  roomListdata: {fileID: 11400000, guid: dd382c5e876af954c836115da997fd80, type: 2}
+  roomListData: {fileID: 11400000, guid: dd382c5e876af954c836115da997fd80, type: 2}
 --- !u!4 &572704955
 Transform:
   m_ObjectHideFlags: 0

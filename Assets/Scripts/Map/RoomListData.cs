@@ -31,7 +31,7 @@ public class RoomListData : ScriptableObject
     //Información de las habitaciones
     public void RoomListDataInitializer()
     {
-        RoomObjects.Add(0, (GameObject)Resources.Load("Room0", typeof(GameObject)));
-        RoomDatas.Add(0, new RoomData(RoomObjects[0], 0, new Vector2Int(1,1)));
+        RoomObjects.Add(1, (GameObject)Resources.Load("Room0", typeof(GameObject)));
+        RoomDatas.Add(1, new RoomData(RoomObjects[1], 1, new Vector2Int(4,4)));
     }
 }
